@@ -4,7 +4,7 @@ Liju James · [ORCID 0009-0000-2122-305X](https://orcid.org/0009-0000-2122-305X)
 
 **Finding.** The 9 December 2026 UTC LMFDB snapshot contains three incorrect imaginary signs across two Dirichlet L-function records of conductor 47. The discrepancies occur at `s = 1` for Conrey labels 47.2 and 47.42, and at `s = 1/2` for label 47.2. The same signs appear on the public pages and in the API. Rigorous interval evaluation gives negative imaginary parts in all three cases.
 
-[Read the report (PDF)](report.pdf) · [Download the verified release ZIP](https://github.com/lijujames311/lmfdb-mod47-data-audit/releases/download/v1.0.0/lmfdb-mod47-data-audit-v1.0.0.zip)
+[Download the report (PDF)](https://github.com/lijujames311/lmfdb-mod47-data-audit/releases/download/v1.0.0/report.pdf) · [Download the verified release ZIP](https://github.com/lijujames311/lmfdb-mod47-data-audit/releases/download/v1.0.0/lmfdb-mod47-data-audit-v1.0.0.zip)
 
 This release contains a mathematical data-audit report about the LMFDB snapshot collected on 9 December 2026 UTC. It includes the typeset report, its Typst source, selected fields extracted from the archived public responses, and an offline numerical replay.
 
